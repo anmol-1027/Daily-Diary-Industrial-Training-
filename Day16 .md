@@ -1,6 +1,5 @@
 # Day 16 – Cybersecurity Training Diary
-
-**Date:** 13/07/2026  
+  
 **Topic:** Kali Linux Version Checking, GitHub Repository Cloning and Python Environment Setup
 
 ## Tasks Performed
