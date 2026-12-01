@@ -1,6 +1,5 @@
 # Cybersecurity Training – Day 19
-
-**Date:** 17/07/2026  
+ 
 **Topic:** TryHackMe Practical Labs – Network and Service Enumeration
 
 ## Objective
