@@ -1,6 +1,5 @@
 # Day 9 – Introduction to Penetration Testing and Port Scanning
 
-**Date:** 13-07-2026
 
 ## Objective
 The objective of today's session was to understand different cybersecurity job roles, learn the basics of penetration testing, identify the IP address of a target machine, and perform initial network reconnaissance using Metasploitable.
