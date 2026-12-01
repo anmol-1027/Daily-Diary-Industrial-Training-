@@ -1,6 +1,5 @@
 # Day 12 – Network Scanning and Port Enumeration Using Nmap
 
-**Date:** 07 July 2026
 
 ## Objective
 To learn network scanning, identify open ports, detect services and understand different Nmap scanning techniques using the Metasploitable machine.
