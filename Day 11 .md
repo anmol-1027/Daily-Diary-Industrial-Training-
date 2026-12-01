@@ -1,6 +1,6 @@
 # Cyber Security Training – Daily Diary
 ## Day 11 – Firewall (UFW) and Common Network Ports
-**Date:** 15/07/2026
+
 
 ### Objective
 Today's session focused on understanding **Firewalls** in Linux using **UFW (Uncomplicated Firewall)**. The trainer explained how firewalls protect a system by allowing or blocking network traffic. We also learned about common network ports, protocols, and how to create firewall rules.
