@@ -1,6 +1,5 @@
 Cybersecurity Learning Log - Day 15
 
-Date: July 10, 2026
 
 Platform: TryHackMe
 
