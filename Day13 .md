@@ -1,7 +1,5 @@
 # Day 13 – Fundamentals of Computer Networks and IP Addressing
 
-**Date:** 08 July 2026
-
 ## Objective
 
 To understand the basic concepts of computer networks, different types of networks, IP addresses, subnet masks, default gateways and DNS records.
