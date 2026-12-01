@@ -1,6 +1,6 @@
 # Day 14 – DHCP Protocol and Introduction to TryHackMe Labs
 
-**Date:** 09 July 2026
+
 
 ## Objective
 
