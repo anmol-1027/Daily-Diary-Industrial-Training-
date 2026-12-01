@@ -1,5 +1,5 @@
 # Day 7 - Metasploitable Introduction and Basic Attacks
-**Date:** 09 July 2026
+
 
 ## Objective
 The objective of today's session was to understand the purpose of **Metasploitable**, learn how to set it up in VMware, identify its IP address, and perform basic penetration testing from Kali Linux in a controlled environment.
