@@ -1,6 +1,6 @@
 # Day 17 – Cybersecurity Training Diary
 
-**Date:** 14/07/2026  
+
 **Topic:** Introduction to Snort – Network Intrusion Detection Tool
 
 ## Tasks Performed
