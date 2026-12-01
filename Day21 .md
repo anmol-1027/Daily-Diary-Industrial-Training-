@@ -1,6 +1,4 @@
 # Cybersecurity Training – Day 21
-
-**Date:** 21/07/2026  
 **Topic:** Password Generator and Password Strength Checker Using Python
 
 ## Objective
