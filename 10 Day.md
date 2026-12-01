@@ -1,6 +1,5 @@
 # Day 10 – Understanding System Logs in Cybersecurity
 
-**Date:** 14-07-2026
 
 ## Objective
 The objective of today's session was to understand the importance of system logs in cybersecurity, learn about different types of logs, explore how security professionals analyze logs to detect threats, and practice Linux commands used to view and monitor system logs.
