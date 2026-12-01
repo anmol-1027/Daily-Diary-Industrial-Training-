@@ -1,7 +1,5 @@
 # Day 02 - Basic Commands of Kali Linux
 
-**Date:** July 2, 2026
-
 ## Objective
 
 Learn the basic Linux commands used in Kali Linux for navigation, file management, and system operations.
