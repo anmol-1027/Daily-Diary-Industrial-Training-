@@ -1,7 +1,5 @@
 # Day 01 - Introduction to Cybersecurity & Lab Setup
 
-**Date:** July 1, 2026
-
 ## Objective
 
 Understand the fundamentals of cybersecurity and set up the virtual lab environment for hands-on practice.
